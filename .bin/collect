@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+import json
+import sys
+
+d = {}
+for f in sys.argv[1:]:
+    d[f] = open(f).read()
+
+json.dump(d, sys.stdout)
