@@ -1,6 +1,5 @@
 # If not running interactively, don't do anything
 echo $- | grep -q "i" || return
-set +e
 
 TMUX_DEFUALT_SESSION="default"
 if [ -z "$SSH_CLIENT" ] && [ -z "$TMUX" ] && [ -x "$(which tmux 2>/dev/null)" ]; then
@@ -126,6 +125,7 @@ norealias grep='grep --color=auto'
 norealias hgrep='history | grep --color=auto'
 norealias ping="ping -c1 -w 1"
 norealias vim="vvim"
+norealias ivm="vim"
 norealias ssj=ssh
 norealias tw="tmux choose-tree"
 
